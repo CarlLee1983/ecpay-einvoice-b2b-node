@@ -19,12 +19,15 @@ Thank you for considering contributing to this project! Here are the guidelines.
 ## Development Workflow
 
 ### Branch Naming
+
 - `feature/` - New features
 - `fix/` - Bug fixes
 - `docs/` - Documentation updates
 
 ### Commit Message Format
+
 Please use [Conventional Commits](https://www.conventionalcommits.org/) format:
+
 - `feat:` New feature
 - `fix:` Bug fix
 - `docs:` Documentation update
@@ -33,10 +36,12 @@ Please use [Conventional Commits](https://www.conventionalcommits.org/) format:
 - `chore:` Maintenance
 
 ### Code Style
+
 - Run lint: `bun run lint`
 - Run format: `bun run format`
 
 ### Test Requirements
+
 - All new features must include tests
 - Maintain 80%+ coverage
 - Run coverage check: `bun run test:coverage:check`
@@ -51,6 +56,7 @@ Please use [Conventional Commits](https://www.conventionalcommits.org/) format:
 ## Bug Reports
 
 Please use GitHub Issues and provide:
+
 - Problem description
 - Steps to reproduce
 - Expected behavior

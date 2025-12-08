@@ -19,12 +19,15 @@
 ## 開發流程
 
 ### 分支命名
+
 - `feature/` - 新功能
 - `fix/` - Bug 修復
 - `docs/` - 文件更新
 
 ### 提交訊息格式
+
 請使用 [Conventional Commits](https://www.conventionalcommits.org/) 格式：
+
 - `feat:` 新功能
 - `fix:` Bug 修復
 - `docs:` 文件更新
@@ -33,10 +36,12 @@
 - `chore:` 維護性工作
 
 ### 程式碼風格
+
 - 執行 lint：`bun run lint`
 - 執行 format：`bun run format`
 
 ### 測試要求
+
 - 所有新增功能必須包含測試
 - 維持 80% 以上的覆蓋率
 - 執行覆蓋率檢查：`bun run test:coverage:check`
@@ -51,6 +56,7 @@
 ## 問題回報
 
 請使用 GitHub Issues 回報問題，並提供：
+
 - 問題描述
 - 重現步驟
 - 預期行為

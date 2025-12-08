@@ -13,6 +13,7 @@
 If you discover a security vulnerability, please **do not** report it in public GitHub Issues.
 
 Please contact us through:
+
 1. Email the project maintainer
 2. Use GitHub's [Security Advisories](https://github.com/CarlLee1983/ecpay-einvoice-b2b-node/security/advisories/new) feature
 

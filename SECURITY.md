@@ -13,6 +13,7 @@
 如果您發現安全漏洞，請**不要**在公開的 GitHub Issues 中報告。
 
 請透過以下方式聯繫我們：
+
 1. 發送 email 至專案維護者
 2. 或使用 GitHub 的 [Security Advisories](https://github.com/CarlLee1983/ecpay-einvoice-b2b-node/security/advisories/new) 功能
 
