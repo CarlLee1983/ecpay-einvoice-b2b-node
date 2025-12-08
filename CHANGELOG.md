@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0](https://github.com/CarlLee1983/ecpay-einvoice-b2b-node/compare/v1.0.1...v1.1.0) (2025-12-08)
+
+
+### Features
+
+* add workflow_dispatch to publish workflow for manual triggering ([1199088](https://github.com/CarlLee1983/ecpay-einvoice-b2b-node/commit/11990881b02f9eb00e87866912ab498953d49974))
+
 ## [1.0.1](https://github.com/CarlLee1983/ecpay-einvoice-b2b-node/compare/v1.0.0...v1.0.1) (2025-12-08)
 
 
