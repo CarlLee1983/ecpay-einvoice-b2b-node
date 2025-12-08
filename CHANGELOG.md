@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.1](https://github.com/CarlLee1983/ecpay-einvoice-b2b-node/compare/v1.0.0...v1.0.1) (2025-12-08)
+
+
+### Bug Fixes
+
+* correct CJS output path from index.cjs to index.js ([7e60f4b](https://github.com/CarlLee1983/ecpay-einvoice-b2b-node/commit/7e60f4be77e9181de1eed0f7eefbe042670f3f0f))
+* correct types path in exports and add prepublishOnly script ([d2a635d](https://github.com/CarlLee1983/ecpay-einvoice-b2b-node/commit/d2a635d9df03d681734f73b42b410d7b2d91e45a))
+* improve CI build artifact verification with detailed output ([9b19c2f](https://github.com/CarlLee1983/ecpay-einvoice-b2b-node/commit/9b19c2fc9942cbea273a9bc95b2c7ab421d273fb))
+
 ## 1.0.0 (2025-12-08)
 
 ### Features
