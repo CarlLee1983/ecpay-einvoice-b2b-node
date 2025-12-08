@@ -17,6 +17,10 @@ Supports TypeScript and is compatible with Node.js and Bun runtimes.
 ```bash
 npm install ecpay-einvoice-b2b-node
 # or
+yarn add ecpay-einvoice-b2b-node
+# or
+pnpm add ecpay-einvoice-b2b-node
+# or
 bun add ecpay-einvoice-b2b-node
 ```
 
