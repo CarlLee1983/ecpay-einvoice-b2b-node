@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.1](https://github.com/CarlLee1983/ecpay-einvoice-b2b-node/compare/v1.1.0...v1.1.1) (2025-12-08)
+
+
+### Bug Fixes
+
+* add repository field for npm provenance verification ([9d05e62](https://github.com/CarlLee1983/ecpay-einvoice-b2b-node/commit/9d05e621dd295dd2ed807f70b2b0b2fc0b73b662))
+
 ## [1.1.0](https://github.com/CarlLee1983/ecpay-einvoice-b2b-node/compare/v1.0.1...v1.1.0) (2025-12-08)
 
 
