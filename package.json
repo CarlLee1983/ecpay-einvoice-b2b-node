@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "ECPay e-Invoice B2B API wrapper for Node.js (Bun-compatible)",
   "type": "module",
-  "main": "./dist/cjs/index.cjs",
+  "main": "./dist/cjs/index.js",
   "module": "./dist/esm/index.js",
   "types": "./dist/types/index.d.ts",
   "exports": {
@@ -14,7 +14,7 @@
       },
       "require": {
         "types": "./dist/types/index.d.ts",
-        "default": "./dist/cjs/index.cjs"
+        "default": "./dist/cjs/index.js"
       }
     }
   },
@@ -30,7 +30,7 @@
   "scripts": {
     "build": "bun run build:esm && bun run build:cjs && bun run build:types",
     "build:esm": "bun build ./src/index.ts --outdir ./dist/esm --target node --format esm",
-    "build:cjs": "bun build ./src/index.ts --outdir ./dist/cjs --target node --format cjs --outfile index.cjs",
+    "build:cjs": "bun build ./src/index.ts --outdir ./dist/cjs --target node --format cjs",
     "build:types": "tsc --emitDeclarationOnly --outDir ./dist/types",
     "test": "bun test test/",
     "test:node": "node --test ./test/**/*.test.js",
