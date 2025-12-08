@@ -44,7 +44,13 @@ jobs:
 
       - name: Verify build artifacts
         run: |
-          ls -la dist/
+          echo "=== ESM ==="
+          ls -la dist/esm/
           test -f dist/esm/index.js
+          echo "=== CJS ==="
+          ls -la dist/cjs/
           test -f dist/cjs/index.cjs
+          echo "=== Types ==="
+          ls -la dist/types/
           test -f dist/types/index.d.ts
+
