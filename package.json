@@ -1,0 +1,69 @@
+{
+  "name": "ecpay-einvoice-b2b-node",
+  "version": "1.0.0",
+  "description": "ECPay e-Invoice B2B API wrapper for Node.js (Bun-compatible)",
+  "type": "module",
+  "main": "./dist/cjs/index.cjs",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/types/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/types/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/types/index.d.cts",
+        "default": "./dist/cjs/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18",
+    "bun": ">=1.0"
+  },
+  "scripts": {
+    "build": "bun run build:esm && bun run build:cjs && bun run build:types",
+    "build:esm": "bun build ./src/index.ts --outdir ./dist/esm --target node --format esm",
+    "build:cjs": "bun build ./src/index.ts --outdir ./dist/cjs --target node --format cjs --outfile index.cjs",
+    "build:types": "tsc --emitDeclarationOnly --outDir ./dist/types",
+    "test": "bun test test/",
+    "test:node": "node --test ./test/**/*.test.js",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "test:coverage": "bun test --coverage test/",
+    "test:coverage:check": "bun run scripts/check-coverage.ts"
+  },
+  "keywords": [
+    "ecpay",
+    "einvoice",
+    "b2b",
+    "node",
+    "bun",
+    "typescript",
+    "taiwan",
+    "invoice"
+  ],
+  "author": "Carl",
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/bun": "^1.3.4",
+    "@types/node": "^20.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.48.1",
+    "@typescript-eslint/parser": "^8.48.1",
+    "c8": "^10.1.3",
+    "eslint": "^9.39.1",
+    "eslint-config-prettier": "^10.1.8",
+    "globals": "^16.5.0",
+    "prettier": "^3.7.4",
+    "typescript": "^5.0.0",
+    "typescript-eslint": "^8.48.1"
+  }
+}
